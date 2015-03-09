@@ -4,3 +4,4 @@
 * Oxygen/Fuel bars should be in front of level
 * NPC text should be in front of level
 * Particle effect on oxygen bar on gain/loss
+* additional NPCs that are copies of others with small tweaks (e.g. 'shenanigans' instead of 'bananas' Gwen)
