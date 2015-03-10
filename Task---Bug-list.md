@@ -9,3 +9,4 @@
 * maybe make hud be over John? (though for now I think just making the bars closer would work for now?)
 * Re-add icon to build
 * ability to vary tilesets in levels
+* Bug: it seems like rocket fuel lasts a lot longer when you're stuck on a wall, but maybe that's ok?
