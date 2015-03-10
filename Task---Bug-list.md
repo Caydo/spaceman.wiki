@@ -6,3 +6,4 @@
 * Particle effect on oxygen bar on gain/loss
 * additional NPCs that are copies of others with small tweaks (e.g. 'shenanigans' instead of 'bananas' Gwen)
 * make it so the NPC in the window in "Dragon" is always a princess (never male)
+* PLAYER DOESN'T GET STUCK WOOOO - DONE
