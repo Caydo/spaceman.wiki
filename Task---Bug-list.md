@@ -5,7 +5,6 @@
 * after above, populate some tilesets
 * catstellation - bigger particle effect on cat explosion, animate particles to a randomly determined point in the constellation, and activate a sprite / other renderer on the point when particles meet it 
 * initiate timer when you can make a choice
-* remove click to skip - DONE
 * click cats = turn on some object in the sky that kevin make awesome later?
 * maybe make hud be over John? (though for now I think just making the bars closer would work for now?)
 * Re-add icon to build
